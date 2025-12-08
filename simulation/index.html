@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>Queue Simulator</h1>
+            </div>
+            <p>Visualizing FIFO (First In, First Out) Logic</p>
+        </header>
+
+        <main>
+            <div class="visuals-container">
+                <section class="queue-section">
+                    <h2>Logical Queue</h2>
+                    <div class="queue-track" id="queue-visual">
+                        <!-- Queue elements go here -->
+                        <div class="placeholder-text">Empty Queue</div>
+                    </div>
+                </section>
+
+                <section class="array-section">
+                    <h2>Array Representation</h2>
+                    <div class="array-grid" id="array-visual">
+                        <!-- Array slots go here -->
+                        <div class="array-slot index-0"></div>
+                        <div class="array-slot index-1"></div>
+                        <div class="array-slot index-2"></div>
+                        <div class="array-slot index-3"></div>
+                        <div class="array-slot index-4"></div>
+                        <div class="array-slot index-5"></div>
+                        <div class="array-slot index-6"></div>
+                    </div>
+                    <div class="indices">
+                        <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+                    </div>
+                </section>
+            </div>
+
+            <div class="controls-container">
+                <div class="input-group">
+                    <input type="text" id="element-input" placeholder="Enter value" maxlength="5">
+                    <button id="enqueue-btn" class="btn primary">Enqueue</button>
+                    <button id="dequeue-btn" class="btn secondary">Dequeue</button>
+                </div>
+                <!-- Random generate button for convenience -->
+                <button id="random-btn" class="btn text-btn">Add Random</button>
+                <button id="clear-btn" class="btn text-btn error-text">Clear Queue</button>
+            </div>
+
+            <div class="status-panel">
+                <div id="status-message" class="message">Ready</div>
+                <div class="stats">
+                    <span>Front: <span id="front-val">-1</span></span>
+                    <span>Rear: <span id="rear-val">-1</span></span>
+                    <span>Size: <span id="size-val">0</span> / 7</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
